@@ -4,7 +4,7 @@ BlueMap is a tool that generates 3d-maps of your Minecraft-Java-Edition worlds a
 
 ## Table of contents
 
-1. [Installation](../Installation)
+1. [Installation](/Installation)
    1. [On the CLI](../Installation#on-the-cli)
    1. [As a sponge-plugin](../Installation#as-a-sponge-plugin)
 1. [Configuration](../Configuration)
