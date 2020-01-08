@@ -1,4 +1,3 @@
-# Installation
 To run bluemap you need:
 - Java 8
 - Minecraft Java-Edition
