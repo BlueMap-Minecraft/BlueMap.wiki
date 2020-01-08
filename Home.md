@@ -18,3 +18,6 @@ BlueMap is a tool that generates 3d-maps of your Minecraft-Java-Edition worlds a
    1. [Block-properties config](Configuring-mods---mod-resources#block-properties-config)
    1. [Block-colors config](Configuring-mods---mod-resources#block-colors-config)
    1. [Biomes config](Configuring-mods---mod-resources#biomes-config)
+
+## FAQ
+*(todo)*
