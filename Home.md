@@ -10,4 +10,4 @@ Welcome to the BlueMap wiki!
 1. [installing resource-packs]()
 1. [configuring mods / mod resources]()
    1. [general]()
-   1. [block-id config]
+   1. [block-id config]()
