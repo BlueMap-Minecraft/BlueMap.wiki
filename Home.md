@@ -1,13 +1,20 @@
-Welcome to the BlueMap wiki!
+# Welcome to the BlueMap wiki!
 
-1. [installation]()
-   1. [on the CLI]()
-   1. [as a sponge-plugin]()
-1. [configuration]()
-   1. [general]()
-   1. [web-server]()
-   1. [advanced]()
-1. [installing resource-packs]()
-1. [configuring mods / mod resources]()
-   1. [general]()
-   1. [block-id config]()
+BlueMap is a tool that generates 3d-maps of your Minecraft-Java-Edition worlds and displays them in your browser.
+
+## Table of contents
+
+1. [Installation](../Installation)
+   1. [On the CLI](../Installation#on-the-cli)
+   1. [As a sponge-plugin](../Installation#as-a-sponge-plugin)
+1. [Configuration](../Configuration)
+   1. [General](../Configuration#general)
+   1. [Web-server](../Configuration#web-server)
+   1. [Advanced](../Configuration#advanced)
+1. [Installing resource-packs](../Installing-resource-packs)
+1. [Configuring mods / mod resources](../Configuring-mods---mod-resources)
+   1. [General](../Configuring-mods---mod-resources#general)
+   1. [Block-id config](../Configuring-mods---mod-resources#block-id-config)
+   1. [Block-properties config](../Configuring-mods---mod-resources#block-properties-config)
+   1. [Block-colors config](../Configuring-mods---mod-resources#block-colors-config)
+   1. [Biomes config](../Configuring-mods---mod-resources#biomes-config)
