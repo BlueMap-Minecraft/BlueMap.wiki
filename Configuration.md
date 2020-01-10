@@ -54,7 +54,8 @@ webserver {
 - The `maxConnectionCount` field limits the max number of active connections that the web-server accepts simultaneously.
 
 ## Advanced
-Bluemap offers a lot more options to render your maps. In the most cases you don't need this, so you can safely omit Here is a more advanced example of a map-configuration with all available fields used:
+Bluemap offers a lot more options to render your maps. In the most cases you won't really need this, so you can safely omit this section.<br>
+Here is a more advanced example of a map-configuration with all available fields used:
 ```yml
 maps: [
    {
