@@ -15,12 +15,14 @@ In this wiki, i try to explain everything you might need to use BlueMap!<br>
    1. [Web-server](Configuration#web-server)
    1. [Advanced](Configuration#advanced)
 1. [Installing resource-packs](Installing-resource-packs)
-1. [Configuring mods / mod resources](Configuring-mods---mod-resources)
-   1. [General](Configuring-mods---mod-resources#general)
-   1. [Block-id config](Configuring-mods---mod-resources#block-id-config)
-   1. [Block-properties config](Configuring-mods---mod-resources#block-properties-config)
-   1. [Block-colors config](Configuring-mods---mod-resources#block-colors-config)
-   1. [Biomes config](Configuring-mods---mod-resources#biomes-config)
-
+1. [Configuring mods / mod resources](Configuring-mods)
+   1. [General](Configuring-mods#general)
+   1. [Configs](Configuring-mods#configs)
+      1. [Block-id config](Configuring-mods#block-id-config)
+      1. [Block-properties config](Configuring-mods#block-properties-config)
+      1. [Block-colors config](Configuring-mods#block-colors-config)
+      1. [Biomes config](Configuring-mods#biomes-config)
+   1. [Installing those configs](Configuring-mods#installing-those-configs)
+   1. [Infos for modders](Configuring-mods#infos-for-modders)
 ## FAQ
 *(todo)*
