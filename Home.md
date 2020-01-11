@@ -15,7 +15,7 @@ In this wiki, i try to explain everything you might need to use BlueMap!<br>
    1. [Web-server](Configuration#web-server)
    1. [Advanced](Configuration#advanced)
 1. [Installing resource-packs](Installing-resource-packs)
-1. [Configuring mods / mod resources](Configuring-mods)
+1. [Configuring mods](Configuring-mods)
    1. [General](Configuring-mods#general)
    1. [Configs](Configuring-mods#configs)
       1. [Block-id config](Configuring-mods#block-id-config)
