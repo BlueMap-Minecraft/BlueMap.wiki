@@ -55,7 +55,7 @@ webserver {
 
 ## Advanced
 Bluemap also offers more advanced options for how to render your maps.<br>
-Here is a more advanced example of a map-configuration with all available fields used:
+Here is an example of a map-configuration with all available fields used:
 ```yml
 maps: [
    {
