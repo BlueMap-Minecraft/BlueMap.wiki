@@ -24,5 +24,3 @@ In this wiki, i try to explain everything you might need to use BlueMap!<br>
       1. [Biomes config](Configuring-mods#biomes-config)
    1. [Installing those configs](Configuring-mods#installing-those-configs)
    1. [Infos for modders](Configuring-mods#infos-for-modders)
-## FAQ
-*(todo)*
