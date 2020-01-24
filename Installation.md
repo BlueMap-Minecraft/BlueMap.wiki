@@ -20,3 +20,12 @@ If you have a [sponge](https://www.spongepowered.org/)-server, you can use bluem
 - Bluemap will now generate the configuration file here `./config/bluemap/bluemap.conf`, open that config with your favorite editor and read the chapter [Configuration](Configuration) to learn how to configure bluemap.
 - After you have edited the config use the command `/bluemap reload` on your server or restart the server.
 - Run the command `/bluemap render <world>` on the server to start an initial render of the whole world.
+
+## As a bukkit/spigot-plugin
+If you have a [spigot](https://www.spigotmc.org/)-server, you can use bluemap as a plugin on your server. The plugin then renders and actively updates your map when something changes. Render-tasks are paused and resumed if the server shuts down / restarts.
+
+- First you want to download the bluemap-jar. You can choose and download a version from [here](https://github.com/BlueMap-Minecraft/BlueMap/releases). Make sure it targets the BukkitAPI-Version of your server!
+- Put the downloaded jar in the `plugins`-folder of your server and restart the server.
+- Bluemap will now generate the configuration file here `./plugins/bluemap/bluemap.conf`, open that config with your favorite editor and read the chapter [Configuration](Configuration) to learn how to configure bluemap.
+- After you have edited the config use the command `/bluemap reload` on your server or restart the server.
+- Run the command `/bluemap render <world>` on the server to start an initial render of the whole world.
