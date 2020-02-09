@@ -13,6 +13,7 @@ If you need more help, you can always join the [Discord-Server for BlueMap](http
    1. [On the CLI](Installation#on-the-cli)
    1. [As a sponge-plugin](Installation#as-a-sponge-plugin)
    1. [As a bukkit/spigot-plugin](Installation#as-a-bukkitspigot-plugin)
+1. [Commands and Permissions](Commands-and-Permissions)
 1. [Configuration](Configuration)
    1. [General](Configuration#general)
    1. [Web-server](Configuration#web-server)
