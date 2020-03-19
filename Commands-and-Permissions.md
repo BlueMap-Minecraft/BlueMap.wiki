@@ -9,3 +9,4 @@ command | permission | description
 /bluemap render \[world\] \[block-radius\] | bluemap.rendertask.create.world | renders the whole world or optionally a defined radius around the player
 *\[clickable command in /bluemap\]* | bluemap.rendertask.prioritize | prioritizes the clicked render-task
 *\[clickable command in /bluemap\]* | bluemap.rendertask.remove | removes the clicked render-task
+/bluemap debug | bluemap.debug | prints some debug info about the blocks at the players position
