@@ -39,6 +39,9 @@ Here is a checklist:
 - Do you get a message saying `Webserver started...` in your server-console/log? If not, check the configuration again.
 - Is the port (`8100` by default) open and forwarded correctly? Or is your firewall blocking incoming connections on the port? Ask your provider if you don't know this.
 
+### Q: I have black/pink-checkered blocks on my map!
+Read this: https://github.com/BlueMap-Minecraft/BlueMap/wiki/Configuring-mods
+
 ### Q: My block-textures are messed up when i zoom in on the map!
 First, try to clear your browser-cache. *(Ctrl+F5 might not be enough)*<br>
 If that doesn't help you might have changed some bluemap-settings that require a complete re-render of the map:
