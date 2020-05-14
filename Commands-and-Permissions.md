@@ -9,8 +9,6 @@ command | permission | description
 /bluemap pause | bluemap.pause | pauses all rendering
 /bluemap resume | bluemap.resume | resumes all paused rendering
 /bluemap render \[world\] \[block-radius\] | bluemap.render | renders the whole world or optionally a defined radius around the player
-*\[clickable command in /bluemap\]* | bluemap.render | prioritizes the clicked render-task
-*\[clickable command in /bluemap\]* | bluemap.render | removes the clicked render-task
 /bluemap marker create \<id\> \<map-id\> \<label\> | bluemap.marker | creates a basic POI-Marker at the player position
 /bluemap marker remove \<id\> | bluemap.marker | removes the marker with that id
 /bluemap debug | bluemap.debug | prints some debug info about the blocks at the players position
