@@ -31,6 +31,8 @@ If you need more help, you can always join the [Discord-Server for BlueMap](http
    1. [Infos for modders](Configuring-mods#infos-for-modders)
 
 ## FAQ
+Always try to clear your browser-cache before anything else!  *(Ctrl+F5 might not be enough)*<br>
+
 ### Q: Where can i open my map?
 By default it's your servers public ip-address (e.g. 123.45.67.8) and the port (8100) like this: `http://123.45.67.8:8100/`
 
@@ -50,6 +52,7 @@ Delete the whole folder that contains your rendered map data *(including the `te
 
 ### Q: I have a black map / a lot of the map is missing!
 - Have you used `/bluemap render <world>` yet? If not, do that! :D
+- Press the `clear tile cache` button in BlueMap's menu. This updates all tiles from the server and makes sure your browser has not cached anything weird.
 - Use the command `/bluemap debug`. If that is throwing an error, it is likely that you have a mod installed that is not compatible with bluemap. Check the incompatibilities-list below.. If you don't have any mod from the list, please report the error [here](https://github.com/BlueMap-Minecraft/BlueMap/issues).
 - Have you pregenerated your world? The pregenerated chunks that have not been visited by a player might not have their light-data generated yet. BlueMap needs the light data and ignores chunks that don't have it. So it will only render chunks that have been loaded by a player at least once.
 - Are you using mods? Some mod might prevent minecraft from generating and storing the light-data. BlueMap needs the light data and ignores chunks that don't have it. As a workaround, try to add `ignoreMissingLightData: true` to your map configuration, e.g. right below the `useCompression` setting. 
