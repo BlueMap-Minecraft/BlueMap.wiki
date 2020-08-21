@@ -18,7 +18,7 @@ If you need more help, you can always join the [Discord-Server for BlueMap](http
    1. [General](Configuration#general)
    1. [Web-server](Configuration#web-server)
    1. [Advanced](Configuration#advanced)
-   1. [Live Updates](Configuration#live-updates)
+   1. [Live-Updates](Configuration#live-updates)
 1. [Commands and Permissions](Commands-and-Permissions)
 1. [Installing resource-packs](Installing-resource-packs)
 1. [Configuring mods](Configuring-mods)
