@@ -1,6 +1,6 @@
 # Welcome to the BlueMap wiki!
 
-BlueMap is a tool that generates 3d-maps of your Minecraft (Java-Edition) worlds and displays them in your browser.
+BlueMap is a tool that generates 3d-maps of your Minecraft (Java-Edition) worlds and [displays them in your browser](https://bluecolored.de/bluemap).
 
 In this wiki, i try to explain everything you might need to use BlueMap!<br>
 *(English is not my main language. If you find something wrong, please notify me!)*
