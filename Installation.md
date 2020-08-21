@@ -1,5 +1,5 @@
 To run bluemap you need:
-- Java 8
+- Java 8 or newer
 - Minecraft Java-Edition
 
 ## On the CLI
