@@ -3,6 +3,7 @@
 - [Reddit](https://www.reddit.com/r/BlueMap/)
 
 ## Table of contents
+1. [Welcome/FAQ]()
 1. [Installation](Installation)
    1. [As a sponge-plugin](Installation#as-a-sponge-plugin)
    1. [As a spigot/paper-plugin](Installation#as-a-spigotpaper-plugin)
