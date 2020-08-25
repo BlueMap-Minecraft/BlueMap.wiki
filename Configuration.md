@@ -100,7 +100,7 @@ It currently mainly controls how player-markers are handled.
 liveUpdates: true
 skinDownload: true
 hiddenGameModes: [
-	"spectator"
+  "spectator"
 ]
 hideInvisible: true
 hideSneaking: false
