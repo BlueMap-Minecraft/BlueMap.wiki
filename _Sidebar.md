@@ -1,4 +1,4 @@
-## Visit us
+## Visit BlueMap
 - [Discord](https://discord.gg/zmkyJa3)
 - [Reddit](https://www.reddit.com/r/BlueMap/)
 
