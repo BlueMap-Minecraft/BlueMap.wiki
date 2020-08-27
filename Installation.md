@@ -30,7 +30,7 @@ If you have a [forge](https://minecraftforge.net/) or [fabric](https://fabricmc.
 - After you have edited the configs use the command `/bluemap reload` on your server or restart the server.
 - Run the command `/bluemap render <world>` on the server to start an initial render of the whole world.
 
-## On the CLI / standalone (WIP)
+## On the CLI / standalone
 You can use bluemap as a standalone app using the [CLI](https://en.wikipedia.org/wiki/Command-line_interface). This is useful if you want to render a map of a minecraft-world you have, but don't want to setup a server.
 
 - First you want to download the bluemap-jar. You can choose and download a version from [here](https://github.com/BlueMap-Minecraft/BlueMap/releases). Make sure it targets CLI and is compatible with the minecraft-version of the world you want to render.
