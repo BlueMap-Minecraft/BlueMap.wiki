@@ -8,7 +8,7 @@
    1. [As a sponge-plugin](Installation#as-a-sponge-plugin)
    1. [As a spigot/paper-plugin](Installation#as-a-spigotpaper-plugin)
    1. [As a forge/fabric-mod](Installation#as-a-forgefabric-mod)
-   1. [On the CLI / standalone (WIP)](Installation#on-the-cli--standalone-wip)
+   1. [On the CLI / standalone](Installation#on-the-cli--standalone)
 1. [Configuration](Configuration)
    1. [General](Configuration#general)
    1. [`core.conf`](Configuration#the-core-configuration-coreconf)
