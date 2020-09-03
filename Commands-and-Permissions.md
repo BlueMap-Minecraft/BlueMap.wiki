@@ -1,4 +1,4 @@
-Here is a table with all commands and their permissions that you can use if you use BlueMap as a plugin:
+Here is a table with all commands and their permissions that you can use if you use BlueMap as a plugin/mod:
 
 command | permission | description
 --- | --- | ---
