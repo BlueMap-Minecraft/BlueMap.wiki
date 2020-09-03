@@ -8,7 +8,6 @@ In this wiki, i try to explain everything you might need to use BlueMap!<br>
 If you need more help, you can always join the [Discord-Server for BlueMap](https://discord.gg/zmkyJa3) or [r/BlueMap](https://www.reddit.com/r/BlueMap/) and ask there :)
 
 # FAQ
-Always try to clear your browser-cache before anything else!  *(Ctrl+F5 might not be enough)*<br>
 
 ### Q: Where can i open my map?
 By default it's your servers public ip-address (e.g. 123.45.67.8) and the port (8100) like this: `http://123.45.67.8:8100/`
