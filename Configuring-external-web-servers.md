@@ -1,4 +1,4 @@
-If you don't like the internal webserver or you just need more advanced features, you can host BlueMap on external webservers like [NGINX](https://www.nginx.com/) or [Apache](https://httpd.apache.org/). For this to work you need to do some configuration:
+If you don't like BlueMaps builtin webserver or you just need more advanced features, you can host BlueMap on external webservers like [NGINX](https://www.nginx.com/) or [Apache](https://httpd.apache.org/). For this to work you need to do some configuration:
 
 ## The goal
 BlueMap renders and saves the map in a lot of small parts called "tiles". Those tiles are saved in individual files in a tree-like folder-structure here: `<webroot>/data/<map-id>/`. The file-data is in [json](https://www.json.org/json-de.html)-format. But the files are also compressed with [GZip](https://en.wikipedia.org/wiki/Gzip). The problem now is, that the web-app (browser) is asking for the uncompressed .json files, but a normal webserver only finds the compressed ones. 
@@ -59,3 +59,8 @@ DocumentRoot /var/www/
 </Directory>
 ```
 *(this needs the HEADERS and REWRITE mods for Apache enabled)*
+
+## Live updates
+If you are using a plugin/mod you usually have live- player-markers on your map. For those to work with an external web-server you will need to proxy requests to `/live/..` to the builtin web-server. 
+
+(config examples for this are [WIP](https://en.wikipedia.org/wiki/Work_in_process) ^^)
