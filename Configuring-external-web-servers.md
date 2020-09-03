@@ -3,7 +3,9 @@ If you don't like the internal webserver or you just need more advanced features
 ## The goal
 BlueMap renders and saves the map in a lot of small parts called "tiles". Those tiles are saved in individual files in a tree-like folder-structure here: `<webroot>/data/<map-id>/`. The file-data is in [json](https://www.json.org/json-de.html)-format. But the files are also compressed with [GZip](https://en.wikipedia.org/wiki/Gzip). The problem now is, that the web-app (browser) is asking for the uncompressed .json files, but a normal webserver only finds the compressed ones. 
 
-**For example:** the web-app is asking for a tile: `/data/world/hires/x9/z-8.json`. If your webserver is now searching for that file, it will not find it, because the file it needs is actually this one: `/data/world/hires/x9/z-8.json.gz`! And on top of that it is compressed. So we need to do two things:
+**For example:** the web-app is asking for a tile: `/data/world/hires/x9/z-8.json`. If your webserver is now searching for that file, it will not find it, because the file it needs is actually this one: `/data/world/hires/x9/z-8.json.gz`! And on top of that it is compressed. 
+
+**So we need to do two things:**
 - Internally redirect the request to the .gz variant of the file
 - Tell the browser that the file we send is actually GZip compressed and the browser has to decompress it before giving it to the web-app.
 
