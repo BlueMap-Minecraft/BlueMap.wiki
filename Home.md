@@ -7,7 +7,7 @@ In this wiki, i try to explain everything you might need to use BlueMap!<br>
 
 If you need more help, you can always join the [Discord-Server for BlueMap](https://discord.gg/zmkyJa3) or [r/BlueMap](https://www.reddit.com/r/BlueMap/) and ask there :)
 
-## FAQ
+# FAQ
 Always try to clear your browser-cache before anything else!  *(Ctrl+F5 might not be enough)*<br>
 
 ### Q: Where can i open my map?
