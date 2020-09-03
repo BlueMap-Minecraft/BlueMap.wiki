@@ -26,3 +26,7 @@
       1. [Biomes config](Configuring-mods#biomes-config)
    1. [Installing those configs](Configuring-mods#installing-those-configs)
    1. [Infos for modders](Configuring-mods#infos-for-modders)
+1. [Configuring external webservers](Configuring-external-web-servers)
+   1. [The goal](Configuring-external-web-servers#the-goal)
+   1. [NGINX](Configuring-external-web-servers#nginx)
+   1. [Apache](Configuring-external-web-servers#apache)
