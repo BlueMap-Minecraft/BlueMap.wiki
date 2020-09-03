@@ -1,7 +1,7 @@
 If you don't like the internal webserver or you just need more advanced features, you can host BlueMap on external webservers like [NGINX](https://www.nginx.com/) or [Apache](https://httpd.apache.org/). For this to work you need to do some configuration:
 
 ## The goal
-BlueMap renders and saves the map in a lot of small parts called "tiles". Those tiles are saved in individual files in a tree-like folder-structure here: `<webroot>/data/<map-id>/`. The file-data is in [json](https://www.json.org/json-de.html)-format. But the files are also compressed with [GZip](https://en.wikipedia.org/wiki/Gzip). The problem now is, that the web-app (browser) is asking for the uncompressed .json files, but the unconfigured webserver only finds the compressed ones. 
+BlueMap renders and saves the map in a lot of small parts called "tiles". Those tiles are saved in individual files in a tree-like folder-structure here: `<webroot>/data/<map-id>/`. The file-data is in [json](https://www.json.org/json-de.html)-format. But the files are also compressed with [GZip](https://en.wikipedia.org/wiki/Gzip). The problem now is, that the web-app (browser) is asking for the uncompressed .json files, but a normal webserver only finds the compressed ones. 
 
 **For example:** the web-app is asking for a tile: `/data/world/hires/x9/z-8.json`. If your webserver is now searching for that file, it will not find it, because the file it needs is actually this one: `/data/world/hires/x9/z-8.json.gz`! And on top of that it is compressed. So we need to do two things:
 - Internally redirect the request to the .gz variant of the file
