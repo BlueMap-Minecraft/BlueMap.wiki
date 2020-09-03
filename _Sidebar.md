@@ -30,4 +30,4 @@
    1. [The goal](Configuring-external-web-servers#the-goal)
    1. [NGINX](Configuring-external-web-servers#nginx)
    1. [Apache](Configuring-external-web-servers#apache)
-   1. [Apache](Configuring-external-web-servers#live-updates)
+   1. [Live updates](Configuring-external-web-servers#live-updates)
