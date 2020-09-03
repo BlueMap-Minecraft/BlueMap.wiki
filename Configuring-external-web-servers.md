@@ -7,7 +7,7 @@ BlueMap renders and saves the map in a lot of small parts called "tiles". Those 
 
 **So we need to do two things:**
 - Internally redirect the request to the .gz variant of the file
-- Tell the browser that the file we send is actually GZip compressed and the browser has to decompress it before giving it to the web-app.
+- Tell the browser that the file we send is actually GZip compressed and the browser has to decompress it before giving it to the web-app. *(We can do this with the [http-header](https://developer.mozilla.org/en-US/docs/Web/HTTP/Headers) `Content-Encoding: gzip`)*
 
 ## NGINX
 With NGINX it is actually only one config-line that does both things: `gzip_static always;`
