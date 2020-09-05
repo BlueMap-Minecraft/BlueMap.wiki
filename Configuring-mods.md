@@ -13,7 +13,7 @@ The first and most important thing to do this, is to take the **client**-version
 BlueMap will then load that mod like a resource-pack: Try to parse the block-states and models and load the textures.
 
 > **Info:**<br>
-> Some mods might use resource-formats that are not supported. *([Forge's bockstate.json](https://mcforge.readthedocs.io/en/1.14.x/models/blockstates/forgeBlockstates/) just has very limited support)* For this blocks to be rendered you will have to override the resources with alternative resources using the normal format.
+> Some mods might use resource-formats that are not supported. *([Forge's blockstate.json](https://mcforge.readthedocs.io/en/1.14.x/models/blockstates/forgeBlockstates/) just has very limited support)* For this blocks to be rendered you will have to override the resources with alternative resources using the normal format.
 
 After that you might need to do some more configuration. Go through the chapters below and prepare the config files.
 
