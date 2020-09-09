@@ -22,7 +22,7 @@ server {
   root /var/www; 
   
   location / {
-    try_files $uri $uri/;
+    try_files $uri $uri/ =404 ;
   }
   
   # We only want the map-tiles, so only files in the data/ folder should use this setting
