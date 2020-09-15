@@ -17,6 +17,9 @@ Here is a checklist:
 - Do you get a message saying `Webserver started...` in your server-console/log? If not, check the configuration again.
 - Is the port (`8100` by default) open and forwarded correctly? Or is your firewall blocking incoming connections on the port? Ask your provider if you don't know this.
 
+### Q: I am getting `404 - Not Found` when i open the map
+Check your `core.conf` configuration file, did you set `accept-download` to `true`?
+
 ### Q: I have black/pink-checkered blocks on my map!
 Read this: https://github.com/BlueMap-Minecraft/BlueMap/wiki/Configuring-mods
 
