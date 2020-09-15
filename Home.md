@@ -19,6 +19,7 @@ Here is a checklist:
 
 ### Q: I am getting `404 - Not Found` when i open the map
 Check your `core.conf` configuration file, did you set `accept-download` to `true`?
+If yes, check if your `webroot` settings in `render.conf` and `webserver.conf` are set to the correct (same) folder.
 
 ### Q: I have black/pink-checkered blocks on my map!
 Read this: https://github.com/BlueMap-Minecraft/BlueMap/wiki/Configuring-mods
