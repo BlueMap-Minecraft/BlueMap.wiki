@@ -15,3 +15,4 @@ command | permission | description
 /bluemap marker remove \<id\> | bluemap.marker | removes the marker with that id
 /bluemap debug block | bluemap.debug | prints some debug info about the blocks at the players position
 /bluemap debug cache | bluemap.debug | clears bluemap's world-caches
+/bluemap debug flush <world> | bluemap.debug | saves the world and flushes scheduled tile-updates
