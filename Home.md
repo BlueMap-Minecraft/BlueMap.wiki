@@ -22,7 +22,7 @@ Check your `core.conf` configuration file, did you set `accept-download` to `tru
 If yes, check if your `webroot` settings in `render.conf` and `webserver.conf` are set to the correct (same) folder.
 
 ### Q: My map isn't updating!
-BlueMap needs to wait until the server saves the world data to disk, so it may take some time for changes to appear on the map. Also make sure to click "clear tile cache" in the menu on the left to make your browser fetch a fresh copy.
+BlueMap needs to wait until the server saves the world data to disk, so it may take some time for changes to appear on the map. Also make sure to click `clear tile cache` in the menu on the left to make your browser fetch a fresh copy.
 
 ### Q: I have black/pink-checkered blocks on my map!
 Read this: https://github.com/BlueMap-Minecraft/BlueMap/wiki/Configuring-mods
