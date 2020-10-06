@@ -3,6 +3,8 @@ Here is a table with all commands and their permissions that you can use if you 
 command | permission | description
 --- | --- | ---
 /bluemap | bluemap.status | displays BlueMaps render status
+/bluemap version | bluemap.version | displays BlueMaps version and some more usefull system-information
+/bluemap help | bluemap.help | displays a list of all possible BlueMap-commands
 /bluemap reload | bluemap.reload | reloads all resources, configuration-files and the web-server
 /bluemap maps | bluemap.status | shows all maps loaded by BlueMap
 /bluemap worlds | bluemap.status | shows all worlds loaded by BlueMap
