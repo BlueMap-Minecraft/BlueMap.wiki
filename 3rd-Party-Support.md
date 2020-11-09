@@ -2,7 +2,7 @@
 
 API: https://github.com/BlueMap-Minecraft/BlueMapAPI
 
-If you know of any plugin/mod that should be added here, you can ping me on [discord](https://discord.gg/zmkyJa3) in #general and suggest it! :)
+If you know of any plugin/mod that fits into this list, you can ping me on [discord](https://discord.gg/zmkyJa3) in #general and i will add it! :)
 
 ----
 
