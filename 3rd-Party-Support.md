@@ -14,3 +14,6 @@ https://www.spigotmc.org/resources/bluemap-essentials.84365/
 
 - **ChunkyBorder**<br>
 https://www.spigotmc.org/resources/chunkyborder.84278/
+
+- **Lands**<br>
+https://www.spigotmc.org/resources/lands-land-claim-plugin-grief-prevention-protection-gui-management-wars-1-16-support.53313/
