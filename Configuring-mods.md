@@ -106,7 +106,7 @@ This is still a todo, currently unknown biomes are treated as "ocean"-biomes.
 Now you have some config files, but where do they go?
 
 There are 2 places where you can put those configs:
-1. in the config-folder next to the `bluemap.conf`
+1. in the config-folder next to the `core.conf` and `render.conf` etc...
 2. in this folder inside a resource-pack: `assets/<mod-id>/bluemap`
 
 The resource-pack is very usefull if you want to create a mod-integration that is easy to share with others. :)
