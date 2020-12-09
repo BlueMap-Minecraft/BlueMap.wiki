@@ -6,9 +6,6 @@ If you know of any plugin/mod that fits into this list, you can ping me on [disc
 
 ----
 
-- **BlueGuard** *(for **WorldGuard**)*<br>
-https://www.spigotmc.org/resources/blueguard.82954/
-
 - **BlueMap-Essentials** *(for **EssentialsX**)*<br>
 https://www.spigotmc.org/resources/bluemap-essentials.84365/
 
@@ -17,3 +14,6 @@ https://www.spigotmc.org/resources/chunkyborder.84278/
 
 - **Lands**<br>
 https://www.spigotmc.org/resources/lands-land-claim-plugin-grief-prevention-protection-gui-management-wars-1-16-support.53313/
+
+- **BlueBridge** *(for **WorldGuard**)*<br>
+https://github.com/Mark-225/BlueBridge
