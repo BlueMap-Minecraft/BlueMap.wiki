@@ -30,5 +30,6 @@
    1. [The goal](Configuring-external-web-servers#the-goal)
    1. [NGINX](Configuring-external-web-servers#nginx)
    1. [Apache](Configuring-external-web-servers#apache)
+   1. [Caddy](Configuring-external-web-servers#caddy)
    1. [Live updates](Configuring-external-web-servers#live-updates)
 1. [3rd party support](3rd-party-support)
