@@ -60,6 +60,32 @@ DocumentRoot /var/www/
 ```
 *(this needs the HEADERS and REWRITE mods for Apache enabled)*
 
+## Caddy
+Here is a solution from [@mbround18](https://github.com/mbround18) if you are using [Caddy](https://caddyserver.com/). This example also has a proxy for `/live/..` included. *(See [Live updates](#live-updates) below)*
+```
+http://your-domain {
+  root * /usr/share/caddy/
+  file_server
+
+  reverse_proxy /live/*  http://127.0.0.1:8100
+
+  @JSONgz {
+    path *.json
+    file {
+      try_files {path}.gz
+    }
+  }
+
+  route @JSONgz {
+    rewrite {http.matchers.file.relative}
+    header Content-Type application/json
+    header Content-Encoding gzip
+  }
+
+}
+```
+
+
 ## Live updates
 If you are using a plugin/mod you usually have live- player-markers on your map. For those to work with an external web-server you will need to proxy requests to `/live/..` to the builtin web-server. 
 
