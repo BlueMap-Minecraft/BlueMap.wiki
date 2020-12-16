@@ -51,7 +51,6 @@ Currently, there is no general way how to find this info, but here are some thin
 - The mod/plugin [WorldEdit](https://www.curseforge.com/minecraft/mc-mods/worldedit) can create blocks based on numeric-id:meta for you
 - BlueMap generates a folder `missing-configs` that contains files with all blocks BlueMap did not find any configuration for. Those generated configs contain the default values BlueMap "guessed" for the blocks.
 
-In the future, i might create a forge-mod that can generate this config for you. Stay tuned. ^^
 
 ### Block-properties config
 **File:** `blockProperties.json`<br>
