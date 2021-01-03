@@ -9,7 +9,8 @@ If you need more help, you can always join the [Discord-Server for BlueMap](http
 # FAQ
 
 ### Q: Where can i open my map?
-By default it's your servers public ip-address (e.g. 123.45.67.8) and the port (8100) like this: `http://123.45.67.8:8100/`
+By default it's your servers public ip-address (e.g. 123.45.67.8) and the port (8100) like this: `http://123.45.67.8:8100/`<br>
+*(Make sure you replace 123.45.67.8 with **your** server-ip, the same ip that you are using to connect to your minecraft-server!)*
 
 ### Q: I still can't access the website!
 Here is a checklist:
