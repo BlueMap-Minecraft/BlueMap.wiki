@@ -17,3 +17,6 @@ https://www.spigotmc.org/resources/lands-land-claim-plugin-grief-prevention-prot
 
 - **BlueBridge** *(for **WorldGuard**)*<br>
 https://github.com/Mark-225/BlueBridge
+
+- **Player Warps**<br>
+https://www.spigotmc.org/resources/66692/
