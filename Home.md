@@ -52,6 +52,9 @@ Make sure you have **hardware-acceleration enabled** on your browser! Use your f
 You have to add all your worlds to BlueMap's `render.conf`!<br>
 BlueMap has the `world`-world preconfigured, but if your world-folder is not called `world` (or `world_nether`/`world_the_end` on spigot/paper) then you will need to change the default's in the `render.conf`.
 
+### Q: How can i add SSL (HTTPS) to my map?
+BlueMaps integrated webserver does not (and will not) support SSL on its own, but you can e.g. [use NGINX to reverse-proxy your map](Reverse-proxy-BlueMap-with-NGINX) and add SSL that way.
+
 ## Known incompatibilities with other mods
 - JustEnoughIDs (jeid)
 - NotEnoughIDs
