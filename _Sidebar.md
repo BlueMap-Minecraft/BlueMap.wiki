@@ -27,6 +27,7 @@
    1. [Installing those configs](Configuring-mods#installing-those-configs)
    1. [Infos for modders](Configuring-mods#infos-for-modders)
 1. [3rd party support](3rd-party-support)
+1. [Reverse proxy BlueMap with NGINX](Reverse-proxy-BlueMap-with-NGINX)
 1. [Directly hosting BlueMap with external webservers](Directly-hosting-BlueMap-with-external-webservers)
    1. [The goal](Directly-hosting-BlueMap-with-external-webservers#the-goal)
    1. [NGINX](Directly-hosting-BlueMap-with-external-webservers#nginx)
