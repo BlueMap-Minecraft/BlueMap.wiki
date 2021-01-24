@@ -58,3 +58,5 @@ BlueMaps integrated webserver does not (and will not) support SSL on its own, bu
 ## Known incompatibilities with other mods
 - JustEnoughIDs (jeid)
 - NotEnoughIDs
+- OpenCubicChunks
+- SlimeWorldManager
