@@ -16,7 +16,7 @@ server {
   ...
 
   location ~/map(.*)$ {
-    proxy_pass http://localhost:8100$1;
+    proxy_pass http://127.0.0.1:8100$1;
   }
 }
 ```
@@ -31,7 +31,7 @@ server {
   server_name map.mydomain.com;
 
   location / {
-    proxy_pass http://localhost:8100;
+    proxy_pass http://127.0.0.1:8100;
   }
 }
 ```
