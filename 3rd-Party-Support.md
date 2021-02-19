@@ -23,3 +23,6 @@ https://www.spigotmc.org/resources/66692/
 
 - **MCG BlueMap Essentials** *(integration for multiple other plugins)*<br>
 https://www.spigotmc.org/resources/mcg-bluemap-essentials.88940/
+
+- **TownyBlue** *(for **Towny**)*<br>
+https://github.com/Hafixion/TownyBlue
