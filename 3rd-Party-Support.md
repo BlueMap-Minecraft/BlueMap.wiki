@@ -26,3 +26,6 @@ https://www.spigotmc.org/resources/mcg-bluemap-essentials.88940/
 
 - **TownyBlue** *(for **Towny**)*<br>
 https://github.com/Hafixion/TownyBlue
+
+- **BlueMap Skins** *(player-head icons for offline-mode)*<br>
+https://www.spigotmc.org/resources/bluemap-skins.90284/
