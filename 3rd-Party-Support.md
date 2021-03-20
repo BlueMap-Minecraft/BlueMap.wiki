@@ -29,3 +29,6 @@ https://github.com/Hafixion/TownyBlue
 
 - **BlueMap Skins** *(player-head icons for offline-mode)*<br>
 https://www.spigotmc.org/resources/bluemap-skins.90284/
+
+- **BlueMap Mobs** *(icons for mobs)*<br>
+https://www.spigotmc.org/resources/bluemap-mobs.90349/
