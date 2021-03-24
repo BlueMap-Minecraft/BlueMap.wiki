@@ -32,3 +32,6 @@ https://www.spigotmc.org/resources/bluemap-skins.90284/
 
 - **BlueMap Mobs** *(icons for mobs)*<br>
 https://www.spigotmc.org/resources/bluemap-mobs.90349/
+
+- **BlueMap No Ore Texture Pack**<br>
+https://www.spigotmc.org/resources/bluemap-no-ore-texture-pack.90535/
