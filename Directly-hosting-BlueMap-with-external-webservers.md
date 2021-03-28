@@ -30,6 +30,7 @@ server {
   
   # map-tiles are stored compressed, and they have a fallback file that should be returned if the tile does not exist
   location /data/ {
+    error_page 404 =200 /assets/emptyTile.json;
     gzip_static always;
   }
 
