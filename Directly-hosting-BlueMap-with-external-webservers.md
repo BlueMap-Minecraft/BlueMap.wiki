@@ -30,7 +30,7 @@ server {
   
   # map-tiles are stored compressed, and they have a fallback file that should be returned if the tile does not exist
   location /data/ {
-    try_files $uri /bluemap-test/assets/emptyTile.json;
+    try_files $uri /assets/emptyTile.json;
     gzip_static always;
   }
 
