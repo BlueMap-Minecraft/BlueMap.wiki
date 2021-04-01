@@ -46,7 +46,7 @@ server {
 
 ## Apache
 I am not using Apache and i have not tested this myself, but here is a solution from [@kencinder](https://github.com/kencinder) as an example configuration:  
-Tested and modified by @Chicken
+Tested and modified by [@Chicken](https://github.com/Chicken)
 ```apache
 DocumentRoot /var/www/
 <Directory /var/www/>
