@@ -63,7 +63,8 @@ DocumentRoot /var/www/
   RewriteCond %{REQUEST_FILENAME}.gz -s
   RewriteRule ^(.+) $1.gz
   
-  # Check if file doesn't exists
+  # Check if file doesn't exists and is a data file
+  RewriteCond %{REQUEST_URI} "^/data"
   RewriteCond %{REQUEST_FILENAME} !-s
   RewriteCond %{REQUEST_FILENAME} !-l
   RewriteCond %{REQUEST_FILENAME} !-d
