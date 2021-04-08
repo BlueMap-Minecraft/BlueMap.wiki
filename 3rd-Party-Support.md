@@ -35,3 +35,9 @@ https://www.spigotmc.org/resources/bluemap-mobs.90349/
 
 - **BlueMap No Ore Texture Pack**<br>
 https://www.spigotmc.org/resources/bluemap-no-ore-texture-pack.90535/
+
+- **CivsExtras** *(for Civs)*<br>
+https://github.com/JotaFaD/CivsExtras
+
+- **Clear Water Texturepack**<br>
+https://www.spigotmc.org/resources/bluemap-clear-water-texturepack.91054/
