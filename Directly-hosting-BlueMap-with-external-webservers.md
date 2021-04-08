@@ -44,13 +44,13 @@ server {
 }
 ```
 
-## Apache
+## Apache2
+### Apache2 Modules
+*this needs the HEADERS, REWRITE and all PROXY (PROXY and PROXY_HTTP) modules for Apache to be enabled!*  
+*you can check your anabled modules via `# apache2ctl -M` and check whether the modules are enabled.*  
+*after installing any missing module via `# a2enmod MODULENAME` don't forget to restart apache2!*  
 
-This needs the HEADERS, REWRITE and all PROXY (PROXY and PROXY_HTTP) modules for Apache to be enabled!
-
-*(You can check your enabled modules via `# apache2ctl -M` and check whether the modules are enabled.*<br>
-*After installing any missing module via `# a2enmod MODULENAME` don't forget to restart apache2!)*
-
+### Apache2 configuration (apache2.conf)
 ```apache
 DocumentRoot /var/www/
 <Directory /var/www/>
@@ -88,6 +88,14 @@ ProxyPreserveHost On
 ProxyPass /live/ http://127.0.0.1:8100/live/
 ProxyPassReverse /live/ http://127.0.0.1:8100/live/
 ```
+
+### important additional note
+If you set the bluemap webroot via **webserver.conf** and **render.conf** to be somewhere else than the default webserver root (e.g. **/var/www/bluemap/** instead of **/var/www/** ) you have to make sure that you adjust the proxy configuration to match the new path!  
+```
+ProxyPass /bluemap/live/ http://127.0.0.1:8100/live/
+ProxyPassReverse /bluemap/live/ http://127.0.0.1:8100/live/
+```
+otherwise your proxy does not accept the redirection correctly and you will not have player data available!
 
 ## Caddy
 Here is a solution if you are using [Caddy](https://caddyserver.com/):
