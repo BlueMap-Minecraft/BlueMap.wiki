@@ -15,7 +15,7 @@ https://www.spigotmc.org/resources/chunkyborder.84278/
 - **Lands**<br>
 https://www.spigotmc.org/resources/lands-land-claim-plugin-grief-prevention-protection-gui-management-wars-1-16-support.53313/
 
-- **BlueBridge** *(for **WorldGuard**)*<br>
+- **BlueBridge** *(for **WorldGuard** & **GriefPrevention**)*<br>
 https://github.com/Mark-225/BlueBridge
 
 - **Player Warps**<br>
