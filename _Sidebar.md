@@ -1,4 +1,4 @@
-**This wiki has moved!**<br>
+# This wiki has moved!
 It now lives [here](https://bluemap.bluecolored.de/wiki/) :)
 
 <!--
