@@ -1,8 +1,12 @@
+**This wiki has moved!**<br>
+It now lives [here](https://bluemap.bluecolored.de/wiki/) :)
+
+<!--
+
 ## Visit the BlueMap community
 - [Discord](https://discord.gg/zmkyJa3)
 - [Reddit](https://www.reddit.com/r/BlueMap/)
 
-<!--
 ## Table of contents
 1. [Welcome/FAQ](//github.com/BlueMap-Minecraft/BlueMap/wiki)
 1. [Installation](Installation)
